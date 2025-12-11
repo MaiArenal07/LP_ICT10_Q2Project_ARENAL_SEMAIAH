@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pyrotechnic University</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Pyrotechnic University of Pasig</h1>
+        <p style="margin: 10px 0 0 0; font-size: 18px;">Excellence in Education Since 2025</p>
+    </header>
+    
+    <nav>
+        <button id="home-btn">🏠 Home</button>
+        <button id="calc-btn">📊 Grade Calculator</button>
+        <button id="clubs-btn">🎭 Clubs</button>
+    </nav>
+    
+    <div id="home" class="page active">
+        <h2>Welcome to Our University!</h2>
+        <div class="home-content">
+            <div class="highlight">
+                <strong>About Our School:</strong>
+                <p>Pyrotechnic University of Pasig is a premier educational institution dedicated to nurturing young minds and preparing them for future challenges. With our experienced faculty and innovative curriculum, we create an environment where students can thrive.</p>
+            </div>
+            
+            <p>Our state-of-the-art facilities and rich history spanning more than three days make us proud of our traditions of academic excellence and holistic development.</p>
+            
+            <p>We believe in combining traditional learning methods with modern technology to provide quality education for all our students.</p>
+        </div>
+    </div>
+    
+    <div id="calc" class="page">
+        <h2>Student Grade Calculator</h2>
+        
+        <div class="calc-grid">
+            <div>
+                <label><strong>First Name:</strong></label>
+                <input type="text" id="fname" placeholder="Enter your first name">
+            </div>
+            <div>
+                <label><strong>Last Name:</strong></label>
+                <input type="text" id="lname" placeholder="Enter your last name">
+            </div>
+        </div>
+        
+        <h3 style="margin-top: 30px;">Enter Your Grades:</h3>
+        
+        <div class="calc-grid">
+            <div>
+                <label><strong>Science:</strong></label>
+                <select id="science">
+                    <option value="1.0">1.0 - Excellent</option>
+                    <option value="1.5">1.5 - Very Good</option>
+                    <option value="2.0" selected>2.0 - Good</option>
+                    <option value="2.5">2.5 - Average</option>
+                    <option value="3.0">3.0 - Pass</option>
+                </select>
+            </div>
+            <div>
+                <label><strong>Math:</strong></label>
+                <select id="math">
+                    <option value="1.0">1.0 - Excellent</option>
+                    <option value="1.5" selected>1.5 - Very Good</option>
+                    <option value="2.0">2.0 - Good</option>
+                    <option value="2.5">2.5 - Average</option>
+                    <option value="3.0">3.0 - Pass</option>
+                </select>
+            </div>
+            <div>
+                <label><strong>English:</strong></label>
+                <select id="english">
+                    <option value="1.0">1.0 - Excellent</option>
+                    <option value="1.5">1.5 - Very Good</option>
+                    <option value="2.0" selected>2.0 - Good</option>
+                    <option value="2.5">2.5 - Average</option>
+                    <option value="3.0">3.0 - Pass</option>
+                </select>
+            </div>
+            <div>
+                <label><strong>Filipino:</strong></label>
+                <select id="filipino">
+                    <option value="1.0">1.0 - Excellent</option>
+                    <option value="1.5">1.5 - Very Good</option>
+                    <option value="2.0">2.0 - Good</option>
+                    <option value="2.5" selected>2.5 - Average</option>
+                    <option value="3.0">3.0 - Pass</option>
+                </select>
+            </div>
+            <div>
+                <label><strong>P.E.:</strong></label>
+                <select id="pe">
+                    <option value="1.0" selected>1.0 - Excellent</option>
+                    <option value="1.5">1.5 - Very Good</option>
+                    <option value="2.0">2.0 - Good</option>
+                    <option value="2.5">2.5 - Average</option>
+                    <option value="3.0">3.0 - Pass</option>
+                </select>
+            </div>
+            <div>
+                <label><strong>History:</strong></label>
+                <select id="history">
+                    <option value="1.0">1.0 - Excellent</option>
+                    <option value="1.5">1.5 - Very Good</option>
+                    <option value="2.0" selected>2.0 - Good</option>
+                    <option value="2.5">2.5 - Average</option>
+                    <option value="3.0">3.0 - Pass</option>
+                </select>
+            </div>
+        </div>
+        
+        <button class="calc-btn" id="calculate-btn">📈 Calculate GWA</button>
+        
+        <div id="gwaResult" class="result"></div>
+    </div>
+    
+    <div id="clubs" class="page">
+        <h2>School Club Information</h2>
+        
+        <select class="club-select" id="clubSelect">
+            <option value="robotics">🤖 Robotics Club</option>
+            <option value="drama">🎭 Drama Club</option>
+            <option value="basketball">🏀 Basketball Club</option>
+            <option value="music">🎵 Music Club</option>
+            <option value="science">🔬 Science Club</option>
+        </select>
+        <button class="club-btn" id="show-club-btn">Show Club Info</button>
+        
+        <div id="clubDisplay" class="club-info">
+            <h3>🤖 Robotics Club</h3>
+            <div class="club-detail"><strong>Description:</strong> Design, build, and program robots for competitions.</div>
+            <div class="club-detail"><strong>Meeting Time:</strong> Every Tuesday 4:30-5:30 PM</div>
+            <div class="club-detail"><strong>Requirements:</strong> Completed Math & Science prerequisites</div>
+            <div class="club-detail"><strong>Advisor:</strong> Mr. Franco</div>
+            <div class="club-detail"><strong>Students:</strong> 28 members</div>
+            <div class="club-detail"><strong>Category:</strong> Academic</div>
+        </div>
+    </div>
+
+    <footer>
+        <p>Pyrotechnic University of Pasig &copy; 2025</p>
+        <p>Made with ❤️ by a 15-year-old student</p>
+    </footer>
+
+    <!-- Link to external JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>
